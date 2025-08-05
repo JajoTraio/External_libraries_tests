@@ -41,3 +41,6 @@ print("Script completato con successo!")
 
 print("Sto modificando la main branch ahahaah")
 
+print("non solo modifico la new branch ma faccio il merge con la main branch stessa")
+
+
