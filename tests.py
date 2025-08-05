@@ -6,7 +6,9 @@ import scipy.integrate as integrate
 import matplotlib.pyplot as plt
 import pandas as pd
 
-print("provo numpy")
+
+print("vediamo se funge numpy")
+
 
 a=np.array([1,2,3,4,5])
 print("Numpy mean:", np.mean(a))
@@ -22,9 +24,9 @@ print("Scipy integration error estimate:", error)
 
 print("provo matplotlib")
 x = np.linspace(0, 10, 100)
-y = np.sin(x)
+y = 2*np.sin(x)
 plt.plot(x, y)
-plt.title("Sine Wave")
+plt.title("Sine Wave number 2")
 plt.xlabel("x")
 plt.ylabel("sin(x)")
 plt.show()
@@ -37,4 +39,5 @@ print("Pandas mean of col1:", df['col1'].mean())
 print("Pandas mean of col2:", df['col2'].mean())
 print("Script completato con successo!")
 
+print("Sto modificando la main branch ahahaah")
 
