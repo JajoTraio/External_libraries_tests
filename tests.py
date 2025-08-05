@@ -39,7 +39,7 @@ print("Pandas mean of col1:", df['col1'].mean())
 print("Pandas mean of col2:", df['col2'].mean())
 print("Script completato con successo!")
 
-print("Sto modificando la main branch ahahaah")
+print("Sto modificando la main branch")
 
 print("non solo modifico la new branch ma faccio il merge con la main branch stessa")
 
